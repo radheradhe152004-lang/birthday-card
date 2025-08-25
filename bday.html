@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Ashish 🎉</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1:#0ea5e9;
+      --bg2:#1d4ed8;
+      --card:#0b1220cc;
+      --accent:#22d3ee;
+      --accent-2:#f59e0b;
+      --white:#ffffff;
+      --soft:#cbd5e1;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:"Poppins",sans-serif;
+      color:var(--white);
+      background: linear-gradient(120deg,var(--bg1),var(--bg2));
+      background-size: 200% 200%;
+      animation: bgShift 12s ease-in-out infinite;
+      overflow-x:hidden;
+    }
+    @keyframes bgShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+    .wrapper{min-height:100%; display:grid; place-items:center; padding:24px}
+
+    .card{
+      width:min(920px,92vw);
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      backdrop-filter: blur(8px);
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:28px; padding:28px; position:relative; overflow:hidden;
+      box-shadow: 0 20px 80px rgba(0,0,0,.35);
+    }
+
+    .ribbon{
+      position:absolute; top:10px; right:-68px; transform:rotate(30deg);
+      background: linear-gradient(90deg,var(--accent),#7dd3fc);
+      color:#002034; font-weight:800; letter-spacing:.12em;
+      padding:10px 72px; text-transform:uppercase; font-size:10px;
+      box-shadow:0 8px 22px rgba(0,0,0,.25);
+    }
+
+    .header{
+      display:flex; align-items:center; gap:20px; flex-wrap:wrap;
+    }
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 70px;  /* Large A */
+  font-weight: bold;
+  color: #ffffff;  /* White text for contrast */
+  background: linear-gradient(135deg, #ff6f61, #ffb347); /* Gradient */
+  border: 5px solid #fff; /* White border */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  font-family: Arial, sans-serif;
+}
+
+    .title{
+      flex:1 1 auto;
+    }
+    h1{
+      margin:0; font-size:clamp(28px,4.2vw,46px); line-height:1.1; font-weight:800;
+    }
+    .subtitle{
+      margin-top:6px; color:var(--soft); font-weight:400; font-size:clamp(14px,2.2vw,16px)
+    }
+
+    .typewriter{
+      margin-top:14px; font-weight:600; font-size:clamp(16px,2.6vw,20px); width:ch; max-width:100%;
+      display:inline-block; white-space:nowrap; border-right:2px solid rgba(255,255,255,.8);
+      overflow:hidden; animation: typing 5s steps(32,end) 1 both, caret 750ms steps(1,end) infinite;
+    }
+    @keyframes typing{ from{width:0} to{width:32ch} }
+    @keyframes caret{ 50%{border-color:transparent} }
+
+    .tags{display:flex; flex-wrap:wrap; gap:12px; margin:22px 0}
+    .tag{padding:8px 14px; border-radius:999px; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.06); font-weight:600; font-size:14px}
+
+    .note{
+      background:rgba(2,6,23,.6); border:1px dashed rgba(255,255,255,.22); padding:18px; border-radius:16px; line-height:1.7;
+    }
+
+    .reveal{margin-top:12px}
+    .reveal input{display:none}
+    .panel{max-height:0; overflow:hidden; transition:max-height .8s ease; margin-top:10px}
+    .reveal label{
+      display:inline-block; padding:10px 14px; border-radius:12px; background:rgba(255,255,255,.08);
+      border:1px solid rgba(255,255,255,.2); cursor:pointer; font-weight:700
+    }
+    .reveal input:checked ~ .panel{max-height:420px}
+
+    footer{margin-top:22px; color:#9fb3c8; font-size:13px; text-align:center}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <article class="card" role="main" aria-label="Birthday Wish Card">
+      <div class="ribbon">Happy Birthday</div>
+
+      <header class="header">
+        <div class="avatar">A</div>
+        <div class="title">
+          <h1>Happy Birthday, Ashish 🎂</h1>
+          <p class="subtitle">To my closest friend and partner in every adventure.</p>
+          <span class="typewriter">May your year be filled with joy, success.</span>
+        </div>
+      </header>
+
+      <div class="tags" aria-label="Traits">
+        <span class="tag">Supportive</span>
+        <span class="tag">Fun-Loving</span>
+        <span class="tag">Kind</span>
+        <span class="tag">Irreplaceable</span>
+        <span class="tag">Strong</span>
+      </div>
+
+      <section class="note">
+        <p>
+          Dear <strong>Ashish</strong>,
+          on your special day, just a reminder: you’re not getting older, you’re
+          getting <em>legendary</em>. Thanks for every laugh, every rescue, and every
+          memory we’ve shared. Here’s to making many more together!
+        </p>
+        <div class="reveal">
+          <input type="checkbox" id="open-msg" />
+          <label for="open-msg">Open Secret Message 🔐</label>
+          <div class="panel">
+            <p style="margin:14px 0 0">No matter where life takes us, you’ll always have a friend who shows up with
+              support, smiles, and encouragement. Proud of you, Ashish. Let’s make today unforgettable! 🥳</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        Made with ❤️ for Ashish.
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
